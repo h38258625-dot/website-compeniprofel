@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOKO LAPTOP- Profil Perusahaan</title>
+  
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #5d6770;
+            --secondary-color: #fdbbed;
+            --accent-color: #e74c3c;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+        }
+        
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.8rem;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: rgb(245, 150, 202);
+            padding: 5rem 0;
+        }
+        
+        .section-title {
+            position: relative;
+            margin-bottom: 2.5rem;
+            padding-bottom: 0.5rem;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent-color);
+        }
+        
+        .service-card {
+            transition: transform 0.3s;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+        }
+        
+        .laptop-card {
+            transition: all 0.3s;
+            border: none;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .laptop-card:hover {
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        
+        .badge-custom {
+            background-color: var(--accent-color);
+            color: rgb(160, 152, 152);
+        }
+        
+        .testimonial-img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid var(--secondary-color);
+        }
+        
+        .contact-info i {
+            font-size: 1.5rem;
+            color: var(--secondary-color);
+            margin-right: 10px;
+        }
+        
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 3rem 0;
+        }
+        
+        .footer-links a {
+            color: #ecf0f1;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--secondary-color);
+        }
+        
+        .social-icons a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            color: white;
+            margin-right: 10px;
+            transition: all 0.3s;
+        }
+        
+        .social-icons a:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <span class="text-primary">TOKO </span> LAPTOP
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Tentang Kami</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Layanan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">Produk</a>
+                    </li>
+                    <li class="nav-item">                       
+                        <a class="nav-link" href="#contact">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+   
+    <!-- Hero Section -->
+    <section id="home" class="hero-section text-center position-relative overflow-hidden">
+          
+    <div class="container position-relative" style="z-index: 1;">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <h1 class="display-4 fw-bold mb-4 text-white">Solusi Teknologi Terbaik untuk Kebutuhan Anda</h1>
+                <p class="lead mb-5 text-white">Kami menyediakan laptop dan perangkat pendukung berkualitas tinggi dengan harga kompetitif dan layanan purna jual terbaik.</p>
+                <a href="#products" class="btn btn-light btn-lg me-2">Produk Kami</a>
+                <a href="#contact" class="btn btn-outline-light btn-lg">Hubungi Kami</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="section-title">Tentang Kami</h2>
+                    <p class="lead">KONTER LEPTOP telah menjadi pemimpin dalam penyediaan solusi teknologi sejak 2010.</p>
+                    <p>Kami berkomitmen untuk memberikan produk berkualitas dengan harga kompetitif dan layanan purna jual yang memuaskan.
+                         Dengan pengalaman lebih dari 10 tahun di bidang teknologi, kami memahami kebutuhan pelanggan akan perangkat yang andal untuk mendukung produktivitas.</p>
+                    <p>Tim kami terdiri dari profesional yang berpengalaman dan bersertifikat yang siap memberikan solusi terbaik untuk kebutuhan teknologi Anda.</p>
+                    <a href="https://rumahkomputer.net/" class="btn btn-primary mt-3">Lihat Layanan Kami</a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="ratio ratio-16x9">
+                         <video class="hero-video" autoplay muted loop playsinline>
+             <source src="Download (5).mp4" type="video/mp4">
+           </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Layanan Kami</h2>
+                <p class="lead">Berbagai macam layanan profesional untuk memenuhi kebutuhan teknologi Anda</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card card h-100 text-center p-4">
+                        <div class="service-icon mb-3">
+                            <i class="fas fa-laptop-medical"></i>
+                        </div>
+                        <h4>Perbaikan Laptop</h4>
+                        <p>Layanan perbaikan cepat dan profesional untuk berbagai merek dan jenis laptop.</p>
+                        <link rel="stylesheet" href="https://urgent.id/service/laptop">
+                        <a class="btn btn-primary" href="https://urgent.id/service/laptop" role="button">KLIK DI SINI</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card card h-100 text-center p-4">
+                        <div class="service-icon mb-3">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>Tune-Up & Maintenance</h4>
+                        <p>Optimalkan performa laptop Anda dengan layanan tune-up berkala.</p>
+                        <a class="btn btn-primary" href="https://www.asus.com/id/content/tips-dan-trik-menjaga-laptop-ringan-agar-tak-cepat-rusak/" role="button">KLIK DI SINI</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card card h-100 text-center p-4">
+                        <div class="service-icon mb-3">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4>Data Recovery</h4>
+                        <p>Pemulihan data dari harddisk rusak atau terformat dengan tingkat keberhasilan tinggi.</p>
+                         <a class="btn btn-primary" href="https://id.quora.com/Bagaimana-cara-memulihkan-data-dari-hard-disk-yang-rusak" role="button">KLIK DI SINI</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card card h-100 text-center p-4">
+                        <div class="service-icon mb-3">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h4>Konsultasi Teknologi</h4>
+                        <p>Saran ahli untuk memilih perangkat yang tepat sesuai kebutuhan dan budget Anda.</p>
+                         <a class="btn btn-primary" href="https://sisi.id/solutions/system-integrator/?utm_source=google_ads&utm_medium=responsive_ads&utm_campaign=nov&utm_term=konsultan-it&gad_source=1&gad_campaignid=15266798097&gbraid=0AAAAADNtRdrzuJgXRtlW1pgk0rzsI0pIe&gclid=Cj0KCQjwoP_FBhDFARIsANPG24MsZql_iORn-IxMygvVRbyMMEurrTRGc64EB9lm3jQowSr6am1sJVIaAsIqEALw_wcB" role="button">KLIK DI SINI</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Produk Unggulan Kami</h2>
+                <p class="lead">Laptop berkualitas dari merek-merek terbaik dunia</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="laptop-card card h-100">
+                        <div class="badge-custom position-absolute top-0 end-0 mt-2 me-2 px-2 py-1">BEST SELLER</div>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCr_HKWNnXRZZ_4fngHBY2lVzC5VnmWwWpqw&s" class="card-img-top" alt="Asus ROG Zephyrus G14 laptop gaming dengan layar 14-inch dan desain premium">
+                        <div class="card-body">
+                            <h5 class="card-title">Asus ROG Zephyrus G14</h5>
+                            <p class="card-text">Laptop gaming portabel dengan performa tangguh dan baterai tahan lama.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold text-primary">Rp15.999.000</span>
+                                <a href="https://www.agres.id/categories/laptops/laptop-gaming" class="btn btn-sm btn-outline-primary">Beli Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="laptop-card card h-100">
+                        <img src="https://megallery.id/cdn/shop/products/Artboard2_921c077f-7b1f-4d4c-80a8-fd3584944f81_800x.jpg?v=1642064842" class="card-img-top" alt="MacBook Pro M1 laptop profesional dengan chip Apple M1 dan retina display">
+                        <div class="card-body">
+                            <h5 class="card-title">MacBook Pro M1</h5>
+                            <p class="card-text">Laptop profesional dengan chip Apple M1 untuk kreativitas tanpa batas.Nikmati hingga 20 jam penggunaan dengan sekali pengisian daya! MacBook Pro M1 dirancang untuk menemani Anda sepanjang hari, dari rapat hingga sesi kreatif tanpa perlu khawatir tentang pengisian daya.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold text-primary">Rp22.500.000</span>
+                                <a href="https://www.agres.id/categories/laptops/laptop-bisnis" class="btn btn-sm btn-outline-primary">Beli Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="laptop-card card h-100">
+                        <div class="badge-custom position-absolute top-0 end-0 mt-2 me-2 px-2 py-1">NEW</div>
+                        <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full//1021/dell_dell-xps13-9360-ultrabook--13touch-i7-7500u-8gb-256gb-win10pro-_full04.jpg" class="card-img-top" alt="Dell XPS 13 laptop ultralight dengan bezel InfinityEdge dan performa tinggi">
+                        <div class="card-body">
+                            <h5 class="card-title">Dell XPS 13</h5>
+                            <p class="card-text">Laptop ultralight dengan desain elegan dan performa tinggi.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold text-primary">Rp18.750.000</span>
+                                <a href="https://www.agres.id/search?q=dell" class="btn btn-sm btn-outline-primary">Beli Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="laptop-card card h-100">
+                        <img src="https://asset-a.grid.id/crop/0x0:0x0/x/photo/2024/03/15/lenovo-thinkpad-x1-carbon_utama-20240315060036.jpg" class="card-img-top" alt="Lenovo ThinkPad X1 Carbon laptop bisnis dengan keyboard ergonomis dan tahan lama">
+                        <div class="card-body">
+                            <h5 class="card-title">Lenovo ThinkPad X1 Carbon</h5>
+                            <p class="card-text">Laptop bisnis premium dengan ketangguhan dan keamanan terbaik.Dengan bodi yang terbuat dari serat karbon, ThinkPad X1 Carbon tidak hanya ringan dan portabel, tetapi juga sangat tahan lama. Bawa laptop ini ke mana saja tanpa khawatir tentang kerusakan.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold text-primary">Rp21.250.000</span>
+                                <a href="https://www.agres.id/search?q=lenovo" class="btn btn-sm btn-outline-primary">Beli Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="https://www.agres.id/" class="btn btn-outline-primary">Lihat Semua Produk</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Apa Kata Pelanggan Kami</h2>
+                <p class="lead">Testimonial dari pelanggan yang puas dengan layanan kami</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100 p-3">
+                        <div class="card-body text-center">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTYLwzgZNBKsX25ioGH8rzLI2NljqoX_JLJA&s" class="testimonial-img mb-3" alt="Pak Budi - Pengusaha">
+                            <h5 class="card-title">Pak Budi</h5>
+                            <p class="text-muted">Pengusaha</p>
+                            <div class="text-warning mb-3">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="card-text">"Laptop yang saya beli sudah 2 tahun masih lancar dipakai sehari-hari. Garansi dan servisnya sangat membantu."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100 p-3">
+                        <div class="card-body text-center">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3bhcLHGuXNOfu0iVUeODTpazl4xYO-CW_aPXnRP1u6a-w_Fdk06QX7fnOFAmEiT5NJoA&usqp=CAU" class="testimonial-img mb-3" alt="Ibu Ani - Dosen">
+                            <h5 class="card-title">Ibu Ani</h5>
+                            <p class="text-muted">Dosen</p>
+                            <div class="text-warning mb-3">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p class="card-text">"Servis cepat dan harga kompetitif. Staf teknisi juga sangat profesional dalam menangani masalah laptop saya."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100 p-3">
+                        <div class="card-body text-center">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxCrLKYOZE-N_02tJKgUH-DZk29CEHV_9M-Q&s" class="testimonial-img mb-3" alt="Andi - Mahasiswa">
+                            <h5 class="card-title">Andi</h5>
+                            <p class="text-muted">Mahasiswa</p>
+                            <div class="text-warning mb-3">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="card-text">"Dapat laptop gaming dengan harga lebih murah dari toko lain. Bonusnya garansi lebih panjang."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <h2 class="section-title">Hubungi Kami</h2>
+                    <p class="lead">Kami siap membantu kebutuhan teknologi Anda</p>
+                    
+                    <div class="contact-info mt-4">
+                        <div class="d-flex mb-3">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h5 class="mb-1">Alamat</h5>
+                                <p>Jl. Teknologi No. 123, Kota Metropolitan, Indonesia</p>
+                            </div>
+                        </div>
+                        <div class="d-flex mb-3">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h5 class="mb-1">Telepon</h5>
+                                <p>+62 123 4567 8910</p>
+                            </div>
+                        </div>
+                        <div class="d-flex mb-3">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h5 class="mb-1">Email</h5>
+                                <p>info@konterleptop.com</p>
+                            </div>
+                        </div>
+                        <div class="d-flex mb-3">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h5 class="mb-1">Jam Operasional</h5>
+                                <p>Senin - Jum'at: 09.00 - 21.00 WIB</p>
+                                <p>sabtu: 10.00 - 17.00 WIB</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-7">
+                    <div class="card p-4 shadow">
+                        <h4 class="mb-4">Kirim Pesan</h4>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label">Nama Lengkap</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label">Nomor Telepon</label>
+                                    <input type="tel" class="form-control" id="phone">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="subject" class="form-label">Subjek</label>
+                                    <select class="form-select" id="subject">
+                                        <option value="pertanyaan">Pertanyaan Produk</option>
+                                        <option value="servis">Layanan Servis</option>
+                                        <option value="lainnya">Lainnya</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label">Pesan</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+                                <div class="col-12">
+                                      <a class="btn btn-primary" href="https://mail.google.com/mail/u/0/#inbox" role="button">KLIK DI SINI</a>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+   
+       
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Form submission handling
+        const contactForm = document.querySelector('form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Terima kasih! Pesan Anda telah terkirim. Kami akan segera menghubungi Anda.');
+                this.reset();
+            });
+        }
+    </script>
+</body>
+</html>
